@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=twin-lanterns-2026" },
+  { "name": "2-play.jpg", "query": "?shot=play&seed=twin-lanterns-2026" },
+  { "name": "3-hint.jpg", "query": "?shot=hint&seed=twin-lanterns-2026" },
+  { "name": "4-win.jpg", "query": "?shot=win&seed=twin-lanterns-2026" }
+]
